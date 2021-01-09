@@ -1,0 +1,20 @@
+Out of interest, we're trying to get this code (from [here](https://github.com/nicholasdavies/newcovid)) working so we can try the simulations with different parameters. This really is just for interest, we're learning R at the same time.
+
+The paper is available as a [preprint](https://cmmid.github.io/topics/covid19/reports/uk-novel-variant/2020_12_23_Transmissibility_and_severity_of_VOC_202012_01_in_England.pdf) and is currently under peer review.
+
+# Notes
+
+## 9 Jan 2020
+
+Uploaded this fork, where the only edits are some minor [hints in the readme](https://github.com/libbymiller/newcovid/blob/master/covidm_for_fitting/README.md) about installation on a Mac, plus some edits to examples/v1 to add things like the source of the R libraries which seem to be needed. V1 examples now work for me, and I can see roughly at a high level that it's loading data from data/ and generating plots form that which is presumably a small subset of the full data.
+
+This data doesn't seem to work with the V2 model which fails on checking that some data exists in `R/v2/cm2_params.R ` -  
+
+```        reqp(i, "dE2",  "is.numeric(dE2) & all(dE2 >= 0) & any(dE2 > 0)");
+        reqp(i, "dIp2", "is.numeric(dIp2) & all(dIp2 >= 0) & any(dIp2 > 0)");
+        reqp(i, "dIs2", "is.numeric(dIs2) & all(dIs2 >= 0) & any(dIs2 > 0)");
+        reqp(i, "dIa2", "is.numeric(dIa2) & all(dIa2 >= 0) & any(dIa2 > 0)");
+```
+
+so I'm guessing the issue is just that the data is incorrect for the 2nd model (you can see this by adding a line `print(parameters[i]);` around line 65 of `R/v2/cm2_params.R`) This model (v2) is faster according to the readme, and all the other R scripts in the top level directory use v2. 
+
