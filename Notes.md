@@ -22,11 +22,11 @@ I've tried looking at the project using an IDE, [RStudio](https://rstudio.com/pr
 
 For top level .R files, I've tried:
 
-`Rscript data_pre_processing.R` which generates `fitting_data/processed-data-2021-01-06.qs`
-`Rscript prepare_gm_analysis.R` which fails `could not find function "CreateCache"`
-`Rscript lockdown_analysis_region.R` fails `Error in ogcode("*", "gmcty") : Not implemented`
-`Rscript cog_analysis.R` fails `could not find function "CreateCache"`
-`Rscript projections_setup.R` which seems to work
-`Rscript fit.R` which builds the model v2 in C++ I think
+ * `Rscript data_pre_processing.R` which generates `fitting_data/processed-data-2021-01-06.qs`
+ * `Rscript prepare_gm_analysis.R` which fails with `could not find function "CreateCache"`
+ * `Rscript lockdown_analysis_region.R` fails with `Error in ogcode("*", "gmcty") : Not implemented`
+ * `Rscript cog_analysis.R` fails with `could not find function "CreateCache"`
+ * `Rscript projections_setup.R` which seems to work
+ * `Rscript fit.R` which builds the model v2 in C++ I think and fails with `Error in cpp_chgI(TRUE) : could not find function "cpp_chgI"`
 
 I'm at a loss at to what needs running first. Suspect there's a config file I need or something?
