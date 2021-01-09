@@ -16,5 +16,6 @@ This data doesn't seem to work with the V2 model which fails on checking that so
         reqp(i, "dIa2", "is.numeric(dIa2) & all(dIa2 >= 0) & any(dIa2 > 0)");
 ```
 
-so I'm guessing the issue is just that the data is incorrect for the 2nd model (you can see this by adding a line `print(parameters[i]);` around line 65 of `R/v2/cm2_params.R`) This model (v2) is faster according to the readme, and all the other R scripts in the top level directory use v2. 
+so I'm guessing the issue is just that the sample data is incorrect for the 2nd model (you can see this by adding a line `print(parameters[i]);` around line 65 of `R/v2/cm2_params.R`) This model (v2) is faster according to the readme, and all the other R scripts in the top level directory use v2. 
 
+I've tried looking at the project using an IDE, [RStudio](https://rstudio.com/products/rstudio/). I was expecting a structure or ordering to the R files from  `newcovid.Rproj`, but it doesn't do that. It does allow you to inspect the data files in `covidm_for_fitting/data` which are in a binary format.
