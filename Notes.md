@@ -6,7 +6,7 @@ The paper is available as a [preprint](https://cmmid.github.io/topics/covid19/re
 
 ## 9 Jan 2020
 
-Uploaded this fork, where the only edits are some minor [hints in the readme](https://github.com/libbymiller/newcovid/blob/master/covidm_for_fitting/README.md) about installation on a Mac, plus some edits to examples/v1 to add things like the source of the R libraries which seem to be needed. V1 examples now work for me, and I can see roughly at a high level that it's loading data from data/ and generating plots form that which is presumably a small subset of the full data.
+Uploaded this fork, where the only edits are some minor [hints in the readme](https://github.com/libbymiller/newcovid/blob/master/covidm_for_fitting/README.md) about installation on a Mac, plus some edits to `covidm_for_fitting/examples/v1` to add things like the source of the R libraries which seem to be needed. V1 examples now work for me, and I can see roughly at a high level that it's loading data from `covidm_for_fitting/data/` and generating plots from that which is presumably a small subset of the full data?
 
 This data doesn't seem to work with the V2 model which fails on checking that some data exists in `R/v2/cm2_params.R ` -  
 
@@ -19,3 +19,7 @@ This data doesn't seem to work with the V2 model which fails on checking that so
 so I'm guessing the issue is just that the sample data is incorrect for the 2nd model (you can see this by adding a line `print(parameters[i]);` around line 65 of `R/v2/cm2_params.R`) This model (v2) is faster according to the readme, and all the other R scripts in the top level directory use v2. 
 
 I've tried looking at the project using an IDE, [RStudio](https://rstudio.com/products/rstudio/). I was expecting a structure or ordering to the R files from  `newcovid.Rproj`, but it doesn't do that. It does allow you to inspect the data files in `covidm_for_fitting/data` which are in a binary format.
+
+For top level .R files, I've tried:
+
+`Rscript data_pre_processing.R` which generates `fitting_data/processed-data-2021-01-06.qs`
