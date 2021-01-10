@@ -4,6 +4,20 @@ The paper is available as a [preprint](https://cmmid.github.io/topics/covid19/re
 
 # Notes
 
+## 10 Jan 2020
+
+To try and replicate sbp's problems installing, I've added a file to [uninstall all user libraries](blob/master/0-install-packages.R) - I can't replicate his issues though. I've added more library dependencies to [install all](blob/master/0-install-packages.R). 
+
+sbp thinks fit.R looks interesting, I was getting
+
+`Rscript fit.R` fails with `Error in cpp_chgI(TRUE) : could not find function "cpp_chgI"`
+
+This turned out to be from a recent change in the original codebase, so
+
+`git checkout 51c0b8a17a9a24e115d8b cpp_funcs.R `
+
+works. It takes probably days? (I stopped it last time after a few hours) at 400% CPU on my computer. And I guess the fact that the code's being changed makes things difficult. So maybe need a better computer.
+
 ## 9 Jan 2020
 
 Uploaded this fork, where the only edits are some minor [hints in the readme](https://github.com/libbymiller/newcovid/blob/master/covidm_for_fitting/README.md) about installation on a Mac, plus some edits to `covidm_for_fitting/examples/v1` to add things like the source of the R libraries which seem to be needed. V1 examples now work for me, and I can see roughly at a high level that it's loading data from `covidm_for_fitting/data/` and generating plots from that which is presumably a small subset of the full data?
