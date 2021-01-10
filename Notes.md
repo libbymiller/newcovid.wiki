@@ -2,6 +2,8 @@ Out of interest, we're trying to get this code (from [here](https://github.com/n
 
 The paper is available as a [preprint](https://cmmid.github.io/topics/covid19/reports/uk-novel-variant/2020_12_23_Transmissibility_and_severity_of_VOC_202012_01_in_England.pdf) and is currently under peer review.
 
+I think I need to read the paper more closely to understand the names of the R files.
+
 # Notes
 
 ## 11 Jan 2020
