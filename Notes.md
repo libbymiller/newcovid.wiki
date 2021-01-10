@@ -4,6 +4,14 @@ The paper is available as a [preprint](https://cmmid.github.io/topics/covid19/re
 
 # Notes
 
+## 11 Jan 2020
+
+I got fit.R running though I think maybe 50% of its run by using 1% of the loops. This takes 24 minutes on my laptop, with the main iteration taking about 14 minutes. On GCP c2-standard-8 (8 vCPUs, 32 GB memory), build was 1m45, and an iteration 6m50, so about twice as fast. And nowhere near fast enough, we'd be looking at days even with 8 cores. I've not been able to spin up a GPU today because of resource contention, but I wonder if that would help? I'm also not allowed to have more than 78 cores on GCP at the moment, so I can't just throw CPU at it.
+
+I have a set of linux instructions to get it up and running at least which I've added to `covidm_for_fitting/README.md`.
+
+`fit.R` writes files to `fits` so perhaps that suggest an ordering of what to run first.
+
 ## 10 Jan 2020
 
 To try and replicate sbp's problems installing, I've added a file to [uninstall all user libraries](blob/master/0-install-packages.R) - I can't replicate his issues though. I've added more library dependencies to [install all](blob/master/0-install-packages.R). 
