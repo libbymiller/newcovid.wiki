@@ -2,8 +2,6 @@ Out of interest, we're trying to get this code (from [here](https://github.com/n
 
 The paper is available as a [preprint](https://cmmid.github.io/topics/covid19/reports/uk-novel-variant/2020_12_23_Transmissibility_and_severity_of_VOC_202012_01_in_England.pdf) and is currently under peer review.
 
-I think I need to read the paper more closely to understand the names of the R files.
-
 # Notes
 
 ## 11 Jan 2020
@@ -13,6 +11,9 @@ I got fit.R running though I think maybe 50% of its run by using 1% of the loops
 I have a set of linux instructions to get it up and running at least which I've added to `covidm_for_fitting/README.md`.
 
 `fit.R` writes files to `fits` so perhaps that suggest an ordering of what to run first.
+
+I think I need to read the paper more closely to understand the names of the R files.
+
 
 ## 10 Jan 2020
 
