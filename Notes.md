@@ -4,6 +4,17 @@ The paper is available as a [preprint](https://cmmid.github.io/topics/covid19/re
 
 # Notes
 
+## 12 Jan 2020
+
+A few bits of progress
+ * taking an early snapshot of the repo is less inconsistent, and so...
+ * 16 cores on GCP to run fit.R didn't actually complete overnight but would have done eventually if I'd have set it up properly
+ * the resulting file pp10.qs is actually included in later iterations of the repo do I didn't need to run it anyway (fit.R also generates some pdfs and pngs, some identifiable in the paper)
+ * I did a bit of reading about [MCMC](https://en.wikipedia.org/wiki/Markov_chain_Monte_Carlo) and [some basic stuff on genetic algorithms](https://algotech.netlify.app/blog/optimization-with-genetic-algorithm/) so understand a little bit more what's going on
+ * I still don't understand where the actual data comes from and where to change it
+ * looking at the repo, I see refs to pp10.qs, pp17, pp18 - what are these? reruns based on dates?
+ * I re-ran the examples. None of the V2 ones work (whyyy??) but the V1 examples are ok.
+
 ## 11 Jan 2020
 
 I got fit.R running though I think maybe 50% of its run by using 1% of the loops. This takes 24 minutes on my laptop, with the main iteration taking about 14 minutes. On GCP c2-standard-8 (8 vCPUs, 32 GB memory), build was 1m45, and an iteration 6m50, so about twice as fast. And nowhere near fast enough, we'd be looking at days even with 8 cores. I've not been able to spin up a GPU today because of resource contention, but I wonder if that would help? I'm also not allowed to have more than 78 cores on GCP at the moment, so I can't just throw CPU at it.
