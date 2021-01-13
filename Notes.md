@@ -4,17 +4,15 @@ The paper is available as a [preprint](https://cmmid.github.io/topics/covid19/re
 
 # Notes
 
-## 13 Jan 2020
+## 13 Jan 2020
 
 Yesterday late I found [this](https://github.com/ScottishCovidResponse/covid-uk/wiki) - which looks like - and indeed seems to be - full documentation and a simple runner for the underlying covidm model that newcovid uses. This is _amazing_! I've run through it this evening and it works fine. It uses this [api](https://github.com/ScottishCovidResponse/data_pipeline_api) for the data which a bit opaque (though not as opaque as the newcovid repo).
 
 Obvs it doesn't do the newcovid strain. But it's the closest by far to actually having something modifiable. There's even a docker file!
 
-The docs say it's only running the simulations for Scotland, but the code seems to be for England and Wales too. So I'm runnning everything:
+The docs say it's only running the simulations for Scotland, but the code seems to be for England and Wales too. So I'm running everything:
 
-`./scripts/run_model.sh n r` (n is 1, 2.1, 2.2, 3, 4, 5, or 6). 
-
-r the number of stochastic realisations to run should be 50, but I'm doing 5 for now
+`./scripts/run_model.sh n r` (n is 1, 2.1, 2.2, 3, 4, 5, or 6). r, the number of stochastic realisations to run should be 50, but I'm doing 5 for now
 
 * 1 - 12 week interventions
 * 2.1 - national triggering
